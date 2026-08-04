@@ -1,0 +1,8 @@
+# Ignorar todo en la raíz por defecto
+/*
+
+# Permitir únicamente la carpeta Assets y su contenido
+!/Assets/
+
+# Archivo de configuración de Git
+!.gitignore
